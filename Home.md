@@ -1,0 +1,14 @@
+## Documentation
+* [Communications API](CommunicationsAPI)
+* [Settings API](SettingsAPI)
+
+## Architecture
+* [Requirements](Requirements)
+* [Main Components](Main Components)
+
+## Derivative projects
+* [ACCU](https://github.com/LSTS/accu)
+* [ASA](https://github.com/LSTS/asa)
+* [Triton](https://github.com/LSTS/triton)
+* [LAUV Remote](https://play.google.com/store/apps/details?id=pt.omst.lauv)
+
