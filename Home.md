@@ -1,4 +1,5 @@
 ## Documentation
+* [Build Instructions](BuildInstructions)
 * [Communications API](CommunicationsAPI)
 * [Settings API](SettingsAPI)
 
