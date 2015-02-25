@@ -1,4 +1,3 @@
-### Requirements:
 <p>
 * Provide portable and flexible core libraries to develop an android app using the lsts toolchain concepts.
 <br>
