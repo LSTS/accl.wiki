@@ -13,3 +13,5 @@
 * [Triton](https://github.com/LSTS/triton)
 * [LAUV Remote](https://play.google.com/store/apps/details?id=pt.omst.lauv)
 
+## Resources for Developers
+* [Mailing List](https://groups.google.com/forum/#!forum/lsts-android)
