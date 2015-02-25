@@ -5,8 +5,6 @@ Things needed:
 * [Eclipse](https://www.eclipse.org/) 
 (tested with [Luna](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr1))
 **OR** [Android Studio](http://developer.android.com/sdk/index.html#top)
-* [Instructions to import using Android Studio](https://github.com/LSTS/accu/wiki/Android-Studio-Import-Github-Project)
-* [Instructions to import using Eclipse](https://github.com/LSTS/accu/wiki/Eclipse-Import-Github-Project)
 * [Android SDK](http://developer.android.com/sdk/index.html#download)
 * [Eclipse Android Plugin](http://developer.android.com/sdk/installing/installing-adt.html)
 * Android SDK Packages for the target Android SDK Version.
