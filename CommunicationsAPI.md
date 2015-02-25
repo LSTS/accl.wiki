@@ -9,4 +9,4 @@ Java bindings for the IMC protocol.
 <br/>Consult the [API documentation](http://lsts.github.io/imcjava/api-doc/index.html) for better understanding of how it works.
 
 ### Otto
-Otto is an event bus designed to help parts of your application communicate more effectively by passing complex data objects between the [Activity](http://developer.android.com/reference/android/app/Activity.html) and [Fragment](http://developer.android.com/reference/android/app/Fragment.html) objects in your application.
+Otto is an event bus designed to enable different components of application to communicate more effectively with each other by passing any object as an argument.
