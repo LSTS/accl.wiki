@@ -1,0 +1,25 @@
+* Find vehicle guidance given by the operator.
+* Show android position and vehicle and show angle between systems (on the map).
+* Allow to use an external compass to android.
+* Allow center the map on the vehicle (map must be able to follow the systems).
+* Allow generating plan to go to a point on the map.
+* Follow reference / edited plan map.
+* Follow me:
+      1. Send vehicle to a safe distance.
+      2. Use follow reference.
+* Allow to save a position and retain info to communicate with the neptus:
+      1. Send to neptus the request.
+* It should be possible to reconfigure beacons.
+* List plans that are loaded in the vehicle.
+* View loaded plans.
+* Start execution plans.
+* Stop current plan.
+* Abort plans (using blanket / acoustic).
+* View the history of errors / warnings.
+* The fragments should be tagged:
+     1. Basic, advanced, experimental ...
+* Could hide / show panels.
+* Tele-operation vehicle.
+* Choose active system.
+* State entities (group).
+* State of the vehicle.
