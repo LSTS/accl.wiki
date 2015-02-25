@@ -1,5 +1,8 @@
+### Introdution:
 <p>The objective is to define a basic architecture which allows reuse fragments / activities libraries. It is intended to facilitate contribution of multiple users. It should be simple and well documented.
 </p>
+
+### Java packages:
 
 ##### pt.lsts.accl
 Main package containing the extension of Android's [Application](http://developer.android.com/reference/android/app/Application.html) and initializations of [Singleton](http://en.wikipedia.org/wiki/Singleton_pattern) classes
