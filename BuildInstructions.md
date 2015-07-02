@@ -1,35 +1,5 @@
 #### Pre-requirements
 
-Things needed:
-* [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (tested with [openjdk](http://openjdk.java.net/))
-* [Eclipse](https://www.eclipse.org/) 
-(tested with [Luna](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr1))
-**OR** [Android Studio](http://developer.android.com/sdk/index.html#top)
-* [Android SDK](http://developer.android.com/sdk/index.html#download)
-* [Eclipse Android Plugin](http://developer.android.com/sdk/installing/installing-adt.html)
-* Android SDK Packages for the target Android SDK Version.
-
-
-
-#### Installing required Android SDK Packages
-[Open the Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html):
-<br>
-Install the Android API, at the time of writing: Android 5.0(API 21).
-<br>
-Check Android API Level in 
-[AndroidManifest.xml](https://github.com/LSTS/accu/blob/master/AndroidManifest.xml), 
-loook for:
-<br>
-`<uses-sdk android:minSdkVersion="X" />`
-<br>
-You need to have X API level or above
-<br>
-Make sure to select the **whole folder** of the API Level Required.
-
-##### If problems presist do a clean of all projects:
-Project->Clean...->Clean All Projects->OK
-
-
 #### Import Github Project manually
 Before open in an IDE like android studio or eclipse you can import manually the accl git repository by running in your terminal this command:
 >git clone --recursive git@github.com:LSTS/accl.git
