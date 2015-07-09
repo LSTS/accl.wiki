@@ -4,4 +4,4 @@ You can clone, copy, study and further develop from these examples.
 <br>
 All of these examples are in the folder:
 <br>
-`src-examples`
+`[src-examples](https://github.com/LSTS/accl/tree/master/src-examples)`
