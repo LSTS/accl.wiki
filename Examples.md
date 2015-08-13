@@ -1,4 +1,4 @@
-There are a few examples of Desktop and Android applications that use this library.
+There are a few examples both Desktop and Android applications that use this library.
 <br>
 You can clone, copy, study and further develop from these examples.
 <br>
