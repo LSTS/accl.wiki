@@ -1,4 +1,3 @@
-<p>
 Provide portable and flexible core libraries to develop an android app using the [LSTS](https://github.com/LSTS)toolchain concepts.
 <br>
 * Use fragments in a way that pieces of code from a screen to another may be implemented without further modifications.
