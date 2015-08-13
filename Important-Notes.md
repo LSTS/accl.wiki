@@ -1,4 +1,4 @@
-####  Logs
+###  Logs
 In order to have Logs you must give your app permission to write on storage. Through a simple line in the AndroidManifest.xml file, outside `application` tag and inside `manifest` tag.
 <br>
 `<uses-permission android:name="android.permission.WRITE_INTERNAL_STORAGE" />`
