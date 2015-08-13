@@ -8,11 +8,16 @@ Use this command to clone project incluinding its modules:
 <br>
 `$git clone --recursive https://github.com/LSTS/accl.git`
 <br>
-Change to the main folder of the project and build the `accl.jar` file with ant:
+You need to specify the location of Android SDK, usually its `/home/user/android/sdk`, in the file [local.properties](https://github.com/LSTS/accl/blob/master/local.properties).
+<br>
+Change to the main folder of the project and build the library files with ant:
 <br>
 `$cd accl`
 <br>
 `$ant`
 <br>
+Include the files in `outputs/` folder in your project, and you are ready to go.
 <br>
-Include this file  `accl.jar`  in your project, and you are ready to go.
+`accl.jar` includes the basics.
+<br>
+`androidlib.aar` includes the Android Components including Activity, Fragment and Service which you should extend and use in your app for better consistency.
