@@ -15,4 +15,5 @@
 
 ## Resources for Developers
 * [Mailing List](https://groups.google.com/forum/#!forum/lsts-android)
+* [Important Notes](https://github.com/LSTS/accl/wiki/Important-Notes)
 * [Examples](https://github.com/LSTS/accl/wiki/Examples)
