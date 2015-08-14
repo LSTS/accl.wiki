@@ -8,7 +8,7 @@ Use this command to clone project incluinding its modules:
 <br>
 `$git clone --recursive https://github.com/LSTS/accl.git`
 <br>
-You need to specify the location of Android SDK, usually its `/home/user/android/sdk`, in the file [local.properties](https://github.com/LSTS/accl/blob/master/local.properties).
+You need to specify the location of Android SDK, usually its `/home/user/android/sdk`, in the file [local.properties](https://github.com/LSTS/accl/blob/master/androidlib/local.properties).
 <br>
 Change to the main folder of the project and build the library files with ant:
 <br>
