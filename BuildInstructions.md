@@ -3,7 +3,7 @@
 <br>
 * [Ant Build System](http://ant.apache.org/bindownload.cgi)
 
-#### Import Github Project
+#### Clone Github Project
 Use this command to clone project incluinding its modules:
 <br>
 `$git clone --recursive https://github.com/LSTS/accl.git`
