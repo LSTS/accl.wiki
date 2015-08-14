@@ -18,6 +18,6 @@ Change to the main folder of the project and build the library files with ant:
 <br>
 Include the files in `outputs/` folder in your project, and you are ready to go.
 <br>
-`accl.jar` includes only the basics/core Java code. Can be used outside Android Environment.
+`accl.jar` includes only the Java core. Can be used outside Android Environment.
 <br>
-`accl.aar` includes accl.jar and the Android Components including Activity, Fragment and Service which you should extend and use in your app for better consistency.
+`accl.aar` includes the Java core plus the Android Components including Activity, Fragment and Service which you should extend and use in your app for better consistency.
