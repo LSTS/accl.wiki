@@ -2,6 +2,8 @@
 * [JDK 7 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 <br>
 * [Ant Build System](http://ant.apache.org/bindownload.cgi)
+<br>
+* [Gradle Build System](https://gradle.org/gradle-download/)
 
 #### Clone Github Project
 Use this command to clone project incluinding its modules:
