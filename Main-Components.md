@@ -23,4 +23,31 @@ The architecture shall allow reusing fragments / services among applications. Al
    * *WorldState* - Provide access to last known state of external systems.
    * *LocalState* - Access the state of this Android device. It may differ from Android if using external sensors for orientation / location.
 
+## Android Templates
+ * In order to have consistency among [Activities](http://developer.android.com/reference/android/app/Activity.html), [Fragments](http://developer.android.com/reference/android/app/Fragment.html) and [Service](http://developer.android.com/reference/android/app/Service.html), a Template of these Features is provided, which Applications that use this library should use as extension of their own components in order to provide common functionalities and consistency among different applications.
+   * *[AcclActivity](https://github.com/LSTS/accl/blob/master/androidlib/src/main/java/pt/lsts/accl/androidlib/AcclActivity.java)*:
+<br>
+Keeps track of registered Listenners, allows registering and unregistering.
+<br>
+Simple Load/Removal of Fragments.
+<br>
+Some Android utilites.
+<br>
+Pauses and Resumes [AcclBus](https://github.com/LSTS/accl/blob/master/src/pt/lsts/accl/bus/AcclBus.java) uppon [`onPause()`](http://developer.android.com/reference/android/app/Activity.html#onPause()) and [`onResume()`](http://developer.android.com/reference/android/app/Activity.html#onResume()) Calls.
+<br>
 
+   * *[AcclFragment](
+https://github.com/LSTS/accl/blob/master/androidlib/src/main/java/pt/lsts/accl/androidlib/AcclFragment.java)*:
+<br>
+Stores the [View](http://developer.android.com/reference/android/view/View.html) to be searchable for sub components.
+<br>
+Provides access to its Activity's Android Utilities methods.
+
+   * *[AcclService](
+https://github.com/LSTS/accl/blob/master/androidlib/src/main/java/pt/lsts/accl/androidlib/AcclService.java)*:
+<br>
+Provides a simples start method.
+<br>
+Auto register itself as listenner on [AcclBus](https://github.com/LSTS/accl/blob/master/src/pt/lsts/accl/bus/AcclBus.java).
+<br>
+Services that extend this can start Subscribing to IMCMessages right away with the `@Subscribe` annotation.
