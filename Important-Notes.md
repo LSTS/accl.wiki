@@ -3,7 +3,7 @@ In order to have Logs you must give your app permission to write on storage. Thr
 <br>
 `<uses-permission android:name="android.permission.WRITE_INTERNAL_STORAGE" />`
 <br>
-Logs are stored in folder data/log/messages/YYYYMMDD/HHMMSS/Data.lsf.gz
+Logs are stored in folder data/`package.name`/log/messages/YYYYMMDD/HHMMSS/Data.lsf.gz
 <br>
 This file can be openned in [Neptus](https://github.com/LSTS/neptus) MRA.
 <br>
