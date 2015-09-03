@@ -30,7 +30,7 @@ The architecture shall allow reusing fragments / services among applications. Al
 [Fragments](http://developer.android.com/reference/android/app/Fragment.html) 
 and [Services](http://developer.android.com/reference/android/app/Service.html), 
 a Template of these Features is provided, which Application's components should extend in order to provide common functionalities and consistency among different applications. This is done in
-[src-examples](https://github.com/LSTS/accl/tree/master/src-examples)
+[src-examples](https://github.com/LSTS/accl/tree/master/src-examples).
    * *[AcclActivity](https://github.com/LSTS/accl/blob/master/androidlib/src/main/java/pt/lsts/accl/androidlib/AcclActivity.java)*:
 <br>
 Keeps track of registered Listenners, allows registering and unregistering.
