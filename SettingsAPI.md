@@ -31,3 +31,11 @@ class via the corresponding type associated method:
 * `getString(key,default value)`
 <br>
 The second argument `default value` will be returned if no setting with that `key` exists and thus can be used as a debug measure.
+
+
+#### Using `default_settings.csv` file
+
+In order to inittially copy the `default_settings.csv` file from assets and load its values if none exist yet. You should call the method `Settings.initSettings(getBaseContext());` on the initiallization of your application by extending the Android's
+[Application class](http://developer.android.com/reference/android/app/Application.html).
+This is done in the 
+[Settings Example](https://github.com/LSTS/accl/tree/master/src-examples/android/Settings).
