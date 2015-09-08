@@ -1,0 +1,1 @@
+Check the [Settings Example](https://github.com/LSTS/accl/tree/master/src-examples/android/Settings).
